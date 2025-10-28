@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+    <!--     header -section    -->
+    <div id="header-section">
+     <div class="container">
+        <nav>
+            <h1 id="top-name"><span style="color:#ff004f">G</span>ovind</h1>
+             
+            <ul id="menu-items">
+                <li><a href="#header-section">Home</a></li>
+                <li><a href="#about-section">About</a></li>
+                <li><a href="#about-section">Skills</a></li>
+                <li><a href="#project">Projects</a></li>
+                <li><a href="#contact-section">Contact</a></li>
+                <i class="fa-solid fa-circle-xmark" onclick="closefun()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openfun()"></i>
+        </nav>
+        <div class="intro-section">
+            <p>Frontend Developer</p>
+            <h1>Hi,I am <span style="color:#ff004f;">Govind</span><br/> from Visakhapatnam</h1>  
+        </div> 
+     </div>
+      
+    </div>
+    <!--    about section   -->
+    <div id="about-section">
+    <div class="row">
+        <div class="row-col-1">
+            <img src="assets/my pic.jpg" alt="my pic"/>
+        </div>
+        <div class="row-col-2">
+            <h1 class="top-heading">About me</h1>
+            <p>I am Baddi Govinda Rao, a Computer Science and Engineering student with skills in Java, ReactJS, HTML, CSS, JavaScript, and SQL. I enjoy solving problems, building web applications, and exploring innovative technologies. With hands-on experience in projects like risk prediction systems and library management platforms, I am passionate about learning, coding, and creating impactful solutions.</p>
+            <div class="tablets">
+                <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                <p class="tab-links" onclick="opentab('education')">Education</p>
+                <p class="tab-links" onclick="opentab('experience')">Experience</p>
+            </div>
+            <div class="tab-content active-tab" id="skills">
+                <ul>
+                    <li><span>Programming languages:</span><br>Java ,JavaScript</li>
+                     <li><span>Technologies</span><br>HTML,CSS,Reactjs</li>
+                      <li><span>Databases</span><br>Sql</li>
+
+                </ul>
+            </div>
+             <div class="tab-content" id="education">
+                <ul>
+                    <li><span>2018-2019</span><br>Ravindra enlish medium school</li>
+                    <li><span>2019-2021</span><br>Sri chaitanya junior college</li>
+                    <li><span>2021-2025</span><br>Anil Neerukonda institute of technology and sciences</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    </div>
+    <!--   project section-- -->
+    <div id="project">
+         <h1>Projects</h1>
+      <div class="project-section">  
+       
+        <div class="work">
+            <img src="https://img.freepik.com/free-photo/medicine-capsules-global-health-with-geometric-pattern-digital-remix_53876-126742.jpg?semt=ais_hybrid&w=740&q=80" alt="image-1">
+            <div class="layer">
+            <h3>OUD Risk prediction with alert system</h3>
+            <p>It predicts wheater the patient is medically overdosed or not.</p>
+            <p>if overdosed it will sent alert message to consult doctor</p>
+            <p>it was developed by random forest and knn-algorithm for training and prediction</p>
+        </div>
+        </div>
+         <div class="work">
+            <img src="https://www.beacononlinenews.com/wp-content/uploads/images/2023-01-26/school-library.jpg">
+             <div class="layer">
+            <h3>Library Management system</h3>
+           
+            <p>Helps to see the books available in library,due dates of received book and check fines of user account</p>
+            <p>Technologies used: HTML,CSS,JavaScript,reactjs,nodejs and express.js and mongodb</p>
+            </div>
+        </div>
+      </div>
+    </div>
+    <!--     contaact-section   -->
+    <div id="contact-section">
+        
+        <div class="row">  
+        <div class="left-col">
+            <h1 class="head-of-contact">Contact me</h1>
+            <p><i class="fa-solid fa-envelope"></i>baddigovindarao710@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i>6281208065</p>
+            <div class="icons-section">
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/baddi-govinda-rao" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href=""><i class="fa-brands fa-facebook"></i></a> 
+            </div>
+            <a href="assets/Govindresume710.pdf" download class="dowload-cv"><button>Download CV</button></a>
+        </div>
+        <div class="right-col">
+            <form name="submit-to-google-sheet">
+                <input type="text" name="Name" placeholder="Enter Name" required>
+                <input type="email" name="email" placeholder="Enter email" required>
+                <textarea name="message" name="message" placeholder="Your message" rows="6" required></textarea>
+                <button type="submit" class="submit-btn">submit</button>
+            </form>
+            <span id="display-msg"></span>
+        </div>
+        </div>
+    </div>
+    <!--    footer section  ------>
+    <div class="footer-section">
+        <p>copy right@ govind made this with<i class="fa-solid fa-heart"></i> and help of easy tutorials</p>
+    </div>
+<script>
+    const tablinks=document.getElementsByClassName("tab-links")
+    const tabs=document.getElementsByClassName("tab-content")
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(content of tabs){
+            content.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link")
+        document.getElementById(tabname).classList.add("active-tab")
+    }
+    const items=document.getElementById("menu-items")
+    function closefun(){
+        items.style.right="-200px"
+    }
+     function openfun(){
+        items.style.right="0px"
+    }
+   
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbxeJX0TiFq5366YmjpAO78qdWxBPf2KstsMZZ3Kb3Y_fIe2KrQqbaPj2LHfGlpj0WL8Xg/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msgtag=document.getElementById("display-msg")
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msgtag.innerText="Message sent successfully"
+        setTimeout(()=>{
+            msgtag.innerText=""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+
+</script>
+<script src="https://kit.fontawesome.com/b0e3bde4f6.js" crossorigin="anonymous"></script>
+</body>
+</html>
